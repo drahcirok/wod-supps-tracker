@@ -2,8 +2,6 @@
 
 **WOD & Supps Tracker** es una plataforma web de alto rendimiento diseñada para atletas de CrossFit. Permite el registro detallado de entrenamientos diarios (WODs) y el monitoreo de la suplementación (Creatina y Proteína), integrando métricas en tiempo real a través de un dashboard profesional.
 
-Este proyecto fue desarrollado por **Richard**, estudiante de 4to semestre de Ingeniería en Software en la **PUCE Manabí**.
-
 ## 🚀 Stack Tecnológico
 
 El proyecto emplea un stack moderno enfocado en la velocidad de desarrollo y escalabilidad:
